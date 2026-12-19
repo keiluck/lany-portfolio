@@ -10,7 +10,9 @@ AI開発支援ツールを活用しながら、フロントエンド・バック
 
 ## 画面イメージ
 
-<img src="images/WX20261219-113028@2x.png" width="800">
+<img src="images/WX20261219-113028@2x.png" width="300">
+<img src="images/WX20261219-112947@2x.png" width="300">
+<img src="images/WX20261219-112920@2x.png" width="300">
 
 **公開URL：**  
 https://study.lany365.com/
