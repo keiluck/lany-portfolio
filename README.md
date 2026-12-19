@@ -29,10 +29,22 @@ React・Next.js・Java・Spring Bootを使用し、フロントエンドから�
 
 <table>
   <tr>
-    <td><img src="images/main.png" width="400"></td>
-    <td><img src="images/detail.png" width="400"></td>
+     フロントエンド
+  </tr>
+  <tr>
+    <td><img src="images/WX20261219-112649@2x.png" width="260"></td>
+    <td><img src="images/WX20261219-112738@2x.png" width="260"></td>
+    <td><img src="images/WX20261219-112835@2x.png" width="260"></td>
   </tr>
 </table>
+管理画面
+<table>
+  <tr>
+    <td><img src="images/WX20261219-113134@2x.png" width="390"></td>
+    <td><img src="images/WX20261219-113324@2x.png" width="390"></td>
+  </tr>
+</table>
+
 
 
 - [公開サイト](https://study.lany365.com/)
