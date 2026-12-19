@@ -29,7 +29,7 @@ React・Next.js・Java・Spring Bootを使用し、フロントエンドから�
 **開発方法：** AI開発支援ツールを活用
 
 - [公開サイト](https://study.lany365.com/)
-- [詳細・ソースコード]([https://github.com/keiluck/study-web-app](https://github.com/keiluck/lany-portfolio/blob/main/study.md))
+- [詳細・ソースコード](https://github.com/keiluck/lany-portfolio/blob/main/study.md)
 
 ### 02. 留学紹介 Webサイト
 
