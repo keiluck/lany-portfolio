@@ -31,17 +31,17 @@ React・Next.js・Java・Spring Bootを使用し、フロントエンドから�
 - [公開サイト](https://study.lany365.com/)
 - [詳細・ソースコード](https://github.com/keiluck/lany-portfolio/blob/main/study.md)
 
-### 02. 留学紹介 Webサイト
+### 02. 留学情報紹介 Webサイト
 
-React・TypeScriptを使用して、自身で設計・実装した商品展示サイトです。
+React・Next.jsを使用して、自身で設計・実装した留学情報紹介Webサイトです。
 
-商品画像や商品情報を見やすく表示するためのUI設計、コンポーネント開発、画面レイアウトの実装を行いました。
+留学に関する情報を分かりやすく紹介するため、ページ構成やUI設計、コンポーネント開発、画面レイアウトの実装を行いました。
 
-**主な技術：** React / TypeScript / JavaScript / HTML / CSS
+**主な技術：** React / Next.js / TypeScript / JavaScript / HTML / CSS
 
 **開発方法：** AIによるコード生成を使用せず、自身で設計・実装
 
 - [公開サイト](https://main.d1y2emj2a522rv.amplifyapp.com/ja)
-- [詳細・ソースコード](https://github.com/keiluck/product-showcase)
+- [詳細・ソースコード](https://github.com/keiluck/lany-portfolio/blob/main/info-web.md)
 
 
