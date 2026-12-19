@@ -65,9 +65,6 @@ React・Next.jsを使用したWebサイト開発を通じて、コンポーネ�
 - [公開サイト](https://main.d1y2emj2a522rv.amplifyapp.com/ja)
 - [詳細・説明](https://github.com/keiluck/lany-portfolio/blob/main/info-web.md)
 
-**公開URL：**  
-- [公開サイト](https://main.d1y2emj2a522rv.amplifyapp.com/ja)
-
 
 ## 8. 画面イメージ
 
