@@ -32,8 +32,8 @@ React・Next.js・Java・Spring Bootを使用し、フロントエンドから�
 管理画面
 <table>
   <tr>
-    <td><img src="images/WX20261219-113134@2x.png" width="390"></td>
-    <td><img src="images/WX20261219-113324@2x.png" width="390"></td>
+    <td><img src="images/WX20261219-113134@2x.png" width="400"></td>
+    <td><img src="images/WX20261219-113324@2x.png" width="400"></td>
   </tr>
 </table>
 
@@ -54,8 +54,8 @@ React・Next.jsを使用して、自身で設計・実装した留学情報紹�
 
 <table>
   <tr>
-    <td><img src="images/WX20261219-125736@2x.png" width="400"></td>
-    <td><img src="images/WX20261219-125832@2x.png" width="400"></td>
+    <td><img src="images/WX20261219-125736@2x.png" width="500"></td>
+    <td><img src="images/WX20261219-125832@2x.png" width="260"></td>
   </tr>
 </table>
 
