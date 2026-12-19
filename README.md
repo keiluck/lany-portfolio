@@ -62,8 +62,8 @@ React・Next.jsを使用して、自身で設計・実装した留学情報紹�
 
 <table>
   <tr>
-    <td><img src="images/main.png" width="400"></td>
-    <td><img src="images/detail.png" width="400"></td>
+    <td><img src="images/WX20261219-125736@2x.png" width="400"></td>
+    <td><img src="images/WX20261219-125832@2x.png" width="400"></td>
   </tr>
 </table>
 
