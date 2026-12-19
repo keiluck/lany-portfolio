@@ -24,11 +24,6 @@ AI開発支援ツールを活用しながら、フロントエンド・バック
     <td><img src="images/WX20261219-112947@2x.png" width="260"></td>
     <td><img src="images/WX20261219-112920@2x.png" width="260"></td>
   </tr>
-  <tr>
-    <td><img src="images/home.png" width="260"></td>
-    <td><img src="images/study.png" width="260"></td>
-    <td><img src="images/mobile.png" width="260"></td>
-  </tr>
 </table>
 管理画面
 <table>
