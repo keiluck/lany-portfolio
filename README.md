@@ -1,22 +1,14 @@
-# Portfolio
+# ポトフォーリオ
 
-## 自己紹介
+本ポートフォリオでは、これまでに取り組んできたWebアプリケーション開発およびフロントエンド開発の作品を掲載しています。
 
-React・Next.js・Vue・TypeScriptを中心としたフロントエンド開発に携わっています。
+一部の作品については、現在も初期段階または開発途中のものがあり、機能や画面デザインなど、今後さらに改善・拡充していく予定です。
 
-Webアプリケーションの画面設計・実装・既存機能の改修・テストなどの経験があります。
+まだ十分に完成していない部分もございますが、これまでの開発経験や技術への取り組みをご覧いただければ幸いです。
 
-また、AI開発支援ツールを活用した開発にも取り組んでおり、開発効率とコードの品質を意識した開発を心がけています。
+何卒よろしくお願いいたします。
 
-## 技術スキル
-
-- **Frontend:** React, Next.js, Vue.js, TypeScript, JavaScript
-- **Backend:** Java, Spring Boot
-- **Database:** MySQL
-- **Cloud:** AWS（SAA Certified）
-- **Tools:** Git, GitHub, AI開発支援ツール
-
-## Portfolio
+## ポトフォーリオ説明
 
 ### 01. 音声学習・語学学習 Webアプリケーション
 
@@ -48,7 +40,7 @@ React・Next.js・Java・Spring Bootを使用し、フロントエンドから�
 
 
 - [公開サイト](https://study.lany365.com/)
-- [詳細・ソースコード](https://github.com/keiluck/lany-portfolio/blob/main/study.md)
+- [詳細・説明](https://github.com/keiluck/lany-portfolio/blob/main/study.md)
 
 ### 02. 留学情報紹介 Webサイト
 
@@ -68,6 +60,6 @@ React・Next.jsを使用して、自身で設計・実装した留学情報紹�
 </table>
 
 - [公開サイト](https://main.d1y2emj2a522rv.amplifyapp.com/ja)
-- [詳細・ソースコード](https://github.com/keiluck/lany-portfolio/blob/main/info-web.md)
+- [詳細・説明](https://github.com/keiluck/lany-portfolio/blob/main/info-web.md)
 
 
