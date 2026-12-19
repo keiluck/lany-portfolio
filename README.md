@@ -36,12 +36,12 @@ AI開発支援ツールを活用しながら、フロントエンド・バック
      フロントエンド
   </tr>
   <tr>
-    <td><img src="images/WX20261219-113134@2x.png" width="260"></td>
-    <td><img src="images/WX20261219-113324@2x.png" width="260"></td>
+    <td><img src="images/WX20261219-113134@2x.png" width="390"></td>
+    <td><img src="images/WX20261219-113324@2x.png" width="390"></td>
   </tr>
     <tr>
-    <td><img src="images/WX20261219-113345@2x.png" width="260"></td>
-    <td><img src="images/WX20261219-113345@2x.png" width="260"></td>
+    <td><img src="images/WX20261219-113345@2x.png" width="390"></td>
+    <td><img src="images/WX20261219-113345@2x.png" width="390"></td>
   </tr>
   </table>
 
