@@ -9,18 +9,10 @@ PC・スマートフォンの両方に対応したレスポンシブな画面を
 AI開発支援ツールを活用しながら、フロントエンド・バックエンド・データベース・AWS環境へのデプロイまで、一連のWebアプリケーション開発に取り組みました。
 
 ## 画面イメージ
-
+展示画面
 <table>
   <tr>
-    <td align="center">
-      <strong>トップページ</strong>
-    </td>
-    <td align="center">
-      <strong>音声学習</strong>
-    </td>
-    <td align="center">
-      <strong>スマートフォン</strong>
-    </td>
+     フロントエンド
   </tr>
   <tr>
     <td><img src="images/WX20261219-112649@2x.png" width="260"></td>
@@ -38,12 +30,20 @@ AI開発支援ツールを活用しながら、フロントエンド・バック
     <td><img src="images/mobile.png" width="260"></td>
   </tr>
 </table>
-
-
-**公開URL：**  
-https://study.lany365.com/
-
-
+管理画面
+<table>
+  <tr>
+     フロントエンド
+  </tr>
+  <tr>
+    <td><img src="images/WX20261219-113134@2x.png" width="260"></td>
+    <td><img src="images/WX20261219-113324@2x.png" width="260"></td>
+  </tr>
+    <tr>
+    <td><img src="images/WX20261219-113345@2x.png" width="260"></td>
+    <td><img src="images/WX20261219-113345@2x.png" width="260"></td>
+  </tr>
+  </table>
 
 ## 2. 主な機能
 
