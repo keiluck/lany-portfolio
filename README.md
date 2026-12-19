@@ -1,178 +1,47 @@
-# ポトフォーリオ 01：音声学習・語学学習 Webアプリケーション
+# Portfolio
 
-## 1. プロジェクト概要
+## 自己紹介
 
-日本語・英語の語学学習および各種試験対策を目的とした、音声学習対応のWebアプリケーションです。
+React・Next.js・Vue・TypeScriptを中心としたフロントエンド開発に携わっています。
 
-PC・スマートフォンの両方に対応したレスポンシブな画面を実装し、音声を利用した学習機能、ユーザー認証、学習コンテンツ管理、会員権限管理などの機能を備えています。
+Webアプリケーションの画面設計・実装・既存機能の改修・テストなどの経験があります。
 
-AI開発支援ツールを活用しながら、フロントエンド・バックエンド・データベース・AWS環境へのデプロイまで、一連のWebアプリケーション開発に取り組みました。
+また、AI開発支援ツールを活用した開発にも取り組んでおり、開発効率とコードの品質を意識した開発を心がけています。
 
-## 画面イメージ
-展示画面
-<table>
-  <tr>
-     フロントエンド
-  </tr>
-  <tr>
-    <td><img src="images/WX20261219-112649@2x.png" width="260"></td>
-    <td><img src="images/WX20261219-112738@2x.png" width="260"></td>
-    <td><img src="images/WX20261219-112835@2x.png" width="260"></td>
-  </tr>
-  <tr>
-    <td><img src="images/WX20261219-113028@2x.png" width="260"></td>
-    <td><img src="images/WX20261219-112947@2x.png" width="260"></td>
-    <td><img src="images/WX20261219-112920@2x.png" width="260"></td>
-  </tr>
-  <tr>
-    <td><img src="images/home.png" width="260"></td>
-    <td><img src="images/study.png" width="260"></td>
-    <td><img src="images/mobile.png" width="260"></td>
-  </tr>
-</table>
-管理画面
-<table>
-  <tr>
-     フロントエンド
-  </tr>
-  <tr>
-    <td><img src="images/WX20261219-113134@2x.png" width="390"></td>
-    <td><img src="images/WX20261219-113324@2x.png" width="390"></td>
-  </tr>
-    <tr>
-    <td><img src="images/WX20261219-113345@2x.png" width="390"></td>
-    <td><img src="images/WX20261219-113345@2x.png" width="390"></td>
-  </tr>
-  </table>
+## 技術スキル
 
-## 2. 主な機能
+- **Frontend:** React, Next.js, Vue.js, TypeScript, JavaScript
+- **Backend:** Java, Spring Boot
+- **Database:** MySQL
+- **Cloud:** AWS（SAA Certified）
+- **Tools:** Git, GitHub, AI開発支援ツール
 
-### ① 語学学習・音声学習機能
+## Portfolio
 
-- 日本語・英語の学習コンテンツ
-- 音声を利用したリスニング・発音練習
-- 音声に合わせた学習コンテンツの表示
-- 学習目的に応じたコンテンツの利用
+### 01. 音声学習・語学学習 Webアプリケーション
 
-### ② 試験対策機能
+日本語・英語の語学学習および試験対策を目的としたWebアプリケーションです。
 
-- 各種試験対策コンテンツの掲載
-- 学習コンテンツの分類・表示
-- PC・スマートフォンからの学習に対応
+React・Next.js・Java・Spring Bootを使用し、フロントエンドからバックエンド、AWS Lightsailへのデプロイまで取り組みました。
 
-### ③ ユーザー認証・権限管理
+**主な技術：** React / Next.js / TypeScript / Java / Spring Boot / MySQL / AWS Lightsail
 
-- JWTを利用したログイン認証
-- 無料会員（Free）とVIP会員の権限管理
-- ユーザー権限に応じたコンテンツ利用制御
-- Spring Securityによる認証・認可処理
+**開発方法：** AI開発支援ツールを活用
 
-### ④ 管理機能
+- [公開サイト](https://study.lany365.com/)
+- [詳細・ソースコード](https://github.com/keiluck/study-web-app)
 
-- 学習コンテンツの管理
-- ユーザー情報の管理
-- リッチテキストエディタを利用したコンテンツ編集
+### 02. 留学紹介 Webサイト
 
-## 3. 技術構成
+React・TypeScriptを使用して、自身で設計・実装した商品展示サイトです。
 
-### フロントエンド
+商品画像や商品情報を見やすく表示するためのUI設計、コンポーネント開発、画面レイアウトの実装を行いました。
 
-| 技術 | 用途 |
-|---|---|
-| React 18 | UI開発 |
-| Next.js 14（App Router） | アプリケーション構築・ルーティング |
-| TypeScript | 型安全な開発 |
-| MUI 5 | UIコンポーネント |
-| Zustand | 状態管理 |
-| Axios | REST API通信 |
-| wangEditor 5 | リッチテキスト編集 |
+**主な技術：** React / TypeScript / JavaScript / HTML / CSS
 
-### バックエンド
+**開発方法：** AIによるコード生成を使用せず、自身で設計・実装
 
-| 技術 | 用途 |
-|---|---|
-| Java 17 | バックエンド開発 |
-| Spring Boot 3.x | REST API構築 |
-| Spring Security | 認証・認可 |
-| JWT（jjwt） | トークン認証 |
-| MyBatis-Plus | ORM・データアクセス |
-| MySQL 8 | データベース |
-| BCrypt | パスワード暗号化 |
-| Swagger UI（springdoc-openapi） | API仕様確認・動作検証 |
+- [公開サイト](https://main.d1y2emj2a522rv.amplifyapp.com/ja)
+- [詳細・ソースコード](https://github.com/keiluck/product-showcase)
 
-### インフラ・開発環境
 
-| 技術 | 用途 |
-|---|---|
-| AWS Lightsail | アプリケーションの公開・実行環境 |
-| Git / GitHub | ソースコード管理 |
-| AI開発支援ツール | コード生成・実装支援・デバッグ |
-
-## 4. システム構成・インフラ
-
-フロントエンドとバックエンドを分離した構成で、両方のアプリケーションをAWS Lightsail環境にデプロイしています。
-
-| 構成要素 | 技術・サービス |
-|---|---|
-| フロントエンド | React 18 / Next.js 14 / TypeScript |
-| バックエンド | Java 17 / Spring Boot 3.x |
-| データベース | MySQL 8 |
-| API通信 | REST API / Axios |
-| 認証・認可 | Spring Security / JWT |
-| インフラ | AWS Lightsail |
-| API仕様確認 | Swagger UI |
-
-フロントエンドからREST APIを通じてバックエンドにアクセスし、データの取得・登録・更新などを行います。
-
-AWS Lightsailを利用してアプリケーションを公開し、実際にブラウザからアクセスできる環境を構築しました。
-
-## 5. デモ環境
-
-実際に公開しているアプリケーションを以下から確認できます。
-
-**公開URL：**  
-https://study.lany365.com/
-
-**テストアカウント：**
-
-| 項目 | 内容 |
-|---|---|
-| ID | testUser |
-| Password | testUser |
-| アカウント種別 | テストユーザー |
-
-※ 上記は作品確認用のテストアカウントです。
-
-## 6. 開発内容・取り組み
-
-- React・Next.js・TypeScriptを使用したフロントエンド画面の実装
-- PC・スマートフォンに対応したレスポンシブデザイン
-- Spring BootによるREST APIとの連携
-- JWT認証を利用したログイン機能の実装
-- 無料会員・VIP会員の権限管理
-- MySQLを利用したデータ管理
-- Swagger UIによるAPI仕様確認・動作検証
-- AWS Lightsailを利用したアプリケーションのデプロイ
-- AI開発支援ツールを活用した実装・コード確認・修正・デバッグ
-
-## 7. AIツールの活用
-
-開発効率の向上を目的として、AI開発支援ツールを活用しました。
-
-**主な活用内容：**
-
-- フロントエンド画面・コンポーネントの実装支援
-- バックエンドAPIの実装支援
-- コード生成および既存コードの改善
-- エラー調査・原因分析
-- コードの修正・動作確認・デバッグ
-
-AIが生成したコードについても内容を確認し、必要に応じて修正・調整を行いながら開発を進めました。
-
-## 8. 開発を通じて得た経験
-
-フロントエンドだけでなく、バックエンドAPI、データベース、認証・認可、クラウド環境へのデプロイまで、Webアプリケーション全体の構成と連携について理解を深めることができました。
-
-特に、フロントエンドとバックエンドのAPI連携、ユーザー権限に応じた機能制御、AWS Lightsailを利用した公開環境の構築を通じて、Webアプリケーション全体を構築・運用するための知識と経験を身につけました。
-
-また、AI開発支援ツールを活用することで、開発効率を高めながら、コードの理解・修正・テストを継続して行うことの重要性を学びました。
