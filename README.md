@@ -25,8 +25,15 @@ Webアプリケーションの画面設計・実装・既存機能の改修・�
 React・Next.js・Java・Spring Bootを使用し、フロントエンドからバックエンド、AWS Lightsailへのデプロイまで取り組みました。
 
 **主な技術：** React / Next.js / TypeScript / Java / Spring Boot / MySQL / AWS Lightsail
+## 画面イメージ
 
-**開発方法：** AI開発支援ツールを活用
+<table>
+  <tr>
+    <td><img src="images/main.png" width="400"></td>
+    <td><img src="images/detail.png" width="400"></td>
+  </tr>
+</table>
+
 
 - [公開サイト](https://study.lany365.com/)
 - [詳細・ソースコード](https://github.com/keiluck/lany-portfolio/blob/main/study.md)
@@ -39,7 +46,14 @@ React・Next.jsを使用して、自身で設計・実装した留学情報紹�
 
 **主な技術：** React / Next.js / TypeScript / JavaScript / HTML / CSS
 
-**開発方法：** AIによるコード生成を使用せず、自身で設計・実装
+## 画面イメージ
+
+<table>
+  <tr>
+    <td><img src="images/main.png" width="400"></td>
+    <td><img src="images/detail.png" width="400"></td>
+  </tr>
+</table>
 
 - [公開サイト](https://main.d1y2emj2a522rv.amplifyapp.com/ja)
 - [詳細・ソースコード](https://github.com/keiluck/lany-portfolio/blob/main/info-web.md)
