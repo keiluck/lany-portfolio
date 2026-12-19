@@ -10,9 +10,35 @@ AI開発支援ツールを活用しながら、フロントエンド・バック
 
 ## 画面イメージ
 
-<img src="images/WX20261219-113028@2x.png" width="300">
-<img src="images/WX20261219-112947@2x.png" width="300">
-<img src="images/WX20261219-112920@2x.png" width="300">
+<table>
+  <tr>
+    <td align="center">
+      <strong>トップページ</strong>
+    </td>
+    <td align="center">
+      <strong>音声学習</strong>
+    </td>
+    <td align="center">
+      <strong>スマートフォン</strong>
+    </td>
+  </tr>
+  <tr>
+    <td><img src="images/WX20261219-112649@2x.png" width="260"></td>
+    <td><img src="images/WX20261219-112738@2x.png" width="260"></td>
+    <td><img src="images/WX20261219-112835@2x.png" width="260"></td>
+  </tr>
+  <tr>
+    <td><img src="images/WX20261219-113028@2x.png" width="260"></td>
+    <td><img src="images/WX20261219-112947@2x.png" width="260"></td>
+    <td><img src="images/WX20261219-112920@2x.png" width="260"></td>
+  </tr>
+  <tr>
+    <td><img src="images/home.png" width="260"></td>
+    <td><img src="images/study.png" width="260"></td>
+    <td><img src="images/mobile.png" width="260"></td>
+  </tr>
+</table>
+
 
 **公開URL：**  
 https://study.lany365.com/
