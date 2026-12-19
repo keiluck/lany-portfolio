@@ -62,18 +62,18 @@ React・Next.jsを使用したWebサイト開発を通じて、コンポーネ�
 
 ## 7. 作品リンク
 
-**公開URL：**  
-（留学情報紹介サイトのURL）
+- [公開サイト](https://main.d1y2emj2a522rv.amplifyapp.com/ja)
+- [詳細・説明](https://github.com/keiluck/lany-portfolio/blob/main/info-web.md)
 
-**GitHub：**  
-（ソースコードのURL）
+**公開URL：**  
+- [公開サイト](https://main.d1y2emj2a522rv.amplifyapp.com/ja)
+
 
 ## 8. 画面イメージ
 
-### トップページ
-
-![トップページ](images/home.png)
-
-### 留学情報紹介ページ
-
-![留学情報紹介ページ](images/detail.png)
+<table>
+  <tr>
+    <td><img src="images/WX20261219-125736@2x.png" width="500"></td>
+    <td><img src="images/WX20261219-125832@2x.png" width="260"></td>
+  </tr>
+</table>
